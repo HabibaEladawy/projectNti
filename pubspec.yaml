@@ -1,0 +1,43 @@
+name: project_nti
+description: A new Flutter project.
+
+# Prevent accidental publishing to pub.dev
+publish_to: "none"
+
+# App version: <major>.<minor>.<patch>+<build-number>
+version: 1.0.0+1
+
+environment:
+
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Networking
+  dio: ^5.4.3+1
+
+  # State management
+  bloc: ^8.1.2
+  flutter_bloc: ^8.1.3
+
+  # Loading indicators
+  flutter_spinkit: ^5.2.2
+  image_picker: ^1.2.0
+
+  # iOS-style icons
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+  flutter_lints: ^3.0.2
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/lap_store.png
